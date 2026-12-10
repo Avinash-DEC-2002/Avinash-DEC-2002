@@ -54,15 +54,13 @@ An end-to-end data analytics capstone project focused on analyzing UPI transacti
 
 ## 💼 Professional Experience
 
-**Larsen & Toubro Construction Pvt. Ltd. | 3 Years Experience**
+**Larsen & Toubro Construction Pvt. Ltd. | Mechanical Engineer | 3 Years**
 
-- Utilized Advanced Excel for data management, tracking, reporting, and analysis.
-- Worked with structured datasets to organize, validate, and maintain accurate records.
-- Performed data extraction, filtering, aggregation, and analysis using SQL (MySQL).
-- Developed interactive dashboards and KPI reports using Power BI.
-- Created data visualizations and analytical reports using Tableau.
-- Analyzed operational data to identify trends, patterns, and performance insights.
-- Prepared reports to support data-driven decision-making.
+- Managed and maintained project-related data and records using Advanced Excel.
+- Prepared daily progress reports and operational reports.
+- Monitored project execution activities and maintained inspection records.
+- Handled subcontractor billing and documentation.
+- Used Excel for data tracking, reporting, and analysis.
 
 ---
 
