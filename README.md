@@ -75,7 +75,7 @@ An end-to-end data analytics capstone project focused on analyzing UPI transacti
 
 ## 🤝 Connect With Me
 
-- LinkedIn: www.linkedin.com/in/avinash-maruya-47ba75249
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/avinash-maruya-47ba75249/)
 - GitHub: [Avinash-DEC-2002](https://github.com/Avinash-DEC-2002)
 
 ---
