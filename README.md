@@ -1,16 +1,85 @@
-## Hi there 👋
+# Hi, I'm Avinash Maurya 👋
 
-<!--
-**Avinash-DEC-2002/Avinash-DEC-2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | SQL | Power BI | Python | Advanced Excel
 
-Here are some ideas to get you started:
+I am an aspiring Data Analyst with 3 years of professional experience at Larsen & Toubro Construction and a strong interest in transforming raw data into meaningful business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I am building my expertise in Data Analytics through hands-on projects involving SQL, Python, Power BI, and Excel.
+
+---
+
+## 👨‍💻 About Me
+
+- 🔭 Currently working on Data Analytics projects.
+- 🌱 Learning and improving my skills in Python, SQL, and Power BI.
+- 📊 Interested in Data Analysis, Data Visualization, and Business Intelligence.
+- 💼 3 years of professional experience at Larsen & Toubro Construction.
+- 🎯 Career goal: To build a career as a Data Analyst.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Skills |
+|---|---|
+| Spreadsheet | Advanced Excel |
+| Database | MySQL, SQL |
+| Programming | Python |
+| Data Analysis | Pandas, Data Cleaning |
+| Visualization | Power BI, Tableau |
+| Tools | MySQL Workbench, VS Code, Jupyter Notebook |
+
+---
+
+## 📂 Featured Projects
+
+### 1. UPI Transaction Analysis – Data Analytics with GenAI
+
+An end-to-end data analytics capstone project focused on analyzing UPI transactions, identifying transaction failures, and detecting fraud patterns.
+
+**Technologies Used:**
+- Excel
+- MySQL
+- Python
+- Power BI
+
+**Key Highlights:**
+- Analyzed 100,000 UPI transactions.
+- Identified transaction failure patterns.
+- Performed fraud analysis across devices, merchants, and regions.
+- Developed interactive Power BI dashboards.
+- Created executive-level business insights and recommendations.
+
+---
+
+## 💼 Professional Experience
+
+**Larsen & Toubro Construction Pvt. Ltd. | 3 Years Experience**
+
+- Utilized Advanced Excel for data management, tracking, reporting, and analysis.
+- Worked with structured datasets to organize, validate, and maintain accurate records.
+- Performed data extraction, filtering, aggregation, and analysis using SQL (MySQL).
+- Developed interactive dashboards and KPI reports using Power BI.
+- Created data visualizations and analytical reports using Tableau.
+- Analyzed operational data to identify trends, patterns, and performance insights.
+- Prepared reports to support data-driven decision-making.
+
+---
+
+## 📈 Current Learning Goals
+
+- Improving SQL query writing and data analysis.
+- Developing Python skills for data analytics.
+- Creating interactive dashboards using Power BI.
+- Building real-world data analytics projects.
+
+---
+
+## 🤝 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/avinash-maruya-47ba75249
+- GitHub: [Avinash-DEC-2002](https://github.com/Avinash-DEC-2002)
+
+---
+
+⭐ Thanks for visiting my profile!
