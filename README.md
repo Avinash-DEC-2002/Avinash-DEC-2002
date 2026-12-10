@@ -18,16 +18,13 @@ Currently, I am building my expertise in Data Analytics through hands-on project
 
 ---
 
-## 🛠️ Technical Skills
 
-| Category | Skills |
-|---|---|
-| Spreadsheet | Advanced Excel |
-| Database | MySQL, SQL |
-| Programming | Python |
-| Data Analysis | Pandas, Data Cleaning |
-| Visualization | Power BI, Tableau |
-| Tools | MySQL Workbench, VS Code, Jupyter Notebook |
+## 🧰 Technologies & Tools
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ---
 
@@ -51,6 +48,8 @@ An end-to-end data analytics capstone project focused on analyzing UPI transacti
 - Created executive-level business insights and recommendations.
 
 🔗 **[View Complete Project on GitHub](https://github.com/Avinash-DEC-2002/UPI-Transaction-Analysis)**
+
+---
 
 ## 💼 Professional Experience
 
