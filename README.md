@@ -50,7 +50,7 @@ An end-to-end data analytics capstone project focused on analyzing UPI transacti
 - Developed interactive Power BI dashboards.
 - Created executive-level business insights and recommendations.
 
----
+🔗 **[View Complete Project on GitHub](https://github.com/Avinash-DEC-2002/UPI-Transaction-Analysis)**
 
 ## 💼 Professional Experience
 
