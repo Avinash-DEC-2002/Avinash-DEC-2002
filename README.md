@@ -29,27 +29,87 @@ I have 3 years of professional experience at Larsen & Toubro Construction, where
 
 ---
 
-## 📂 Featured Projects
+📂 Featured Projects
 
-### 1. UPI Transaction Analysis – Data Analytics with GenAI
+1. UPI Transaction Analysis – Data Analytics with GenAI
 
 An end-to-end data analytics capstone project focused on analyzing UPI transactions, identifying transaction failures, and detecting fraud patterns.
 
-**Technologies Used:**
-- Excel
-- MySQL
-- Python
-- Power BI
+Technologies Used:
 
-**Key Highlights:**
-- Analyzed 100,000 UPI transactions.
-- Identified transaction failure patterns.
-- Performed fraud analysis across devices, merchants, and regions.
-- Developed interactive Power BI dashboards.
-- Created executive-level business insights and recommendations.
+Excel
 
-🔗 **[View Complete Project on GitHub](https://github.com/Avinash-DEC-2002/UPI-Transaction-Analysis)**
+MySQL
 
+Python
+
+Power BI
+
+Key Highlights:
+
+Analyzed 100,000 UPI transactions.
+
+Identified transaction failure patterns.
+
+Performed fraud analysis across devices, merchants, and regions.
+
+Developed interactive Power BI dashboards.
+
+Created executive-level business insights and recommendations.
+
+🔗 View Complete Project on GitHub
+
+2. E-Commerce Database Management & SQL Analysis
+
+Designed and managed a relational E-Commerce database using MySQL, including database relationships, constraints, and SQL queries.
+
+Technologies Used:
+
+MySQL
+
+MySQL Workbench
+
+SQL
+
+Key Highlights:
+
+Designed a relational database with six tables.
+
+Implemented Primary Keys, Foreign Keys, UNIQUE, and CHECK constraints.
+
+Practiced Joins, Aggregate Functions, and Subqueries.
+
+Performed business-oriented SQL analysis.
+
+Created an Entity Relationship Diagram (ERD).
+
+🔗 View Complete Project on GitHub
+
+3. Amazon Sales & Delivery Performance Dashboard
+
+An Excel-based dashboard project focused on analyzing sales performance, product categories, regional trends, and delivery status.
+
+Technologies Used:
+
+Microsoft Excel
+
+Pivot Tables
+
+Pivot Charts
+
+Excel Formulas
+
+Key Highlights:
+
+Analyzed Amazon sales and delivery data.
+
+Created interactive dashboard visualizations.
+
+Evaluated regional and product category performance.
+
+Analyzed delivery status and sales trends.
+
+🔗 View Complete Project on GitHub
 ---
 
 ## 💼 Professional Experience
