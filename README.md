@@ -37,11 +37,19 @@ An end-to-end data analytics capstone project focused on analyzing UPI transacti
 
 Technologies Used:
 
+
+
 Excel
+
+
 
 MySQL
 
+
+
 Python
+
+
 
 Power BI
 
@@ -65,9 +73,15 @@ Designed and managed a relational E-Commerce database using MySQL, including dat
 
 Technologies Used:
 
+
+
 MySQL
 
+
+
 MySQL Workbench
+
+
 
 SQL
 
@@ -91,11 +105,18 @@ An Excel-based dashboard project focused on analyzing sales performance, product
 
 Technologies Used:
 
+
+
 Microsoft Excel
+
 
 Pivot Tables
 
+
+
 Pivot Charts
+
+
 
 Excel Formulas
 
@@ -110,7 +131,6 @@ Evaluated regional and product category performance.
 Analyzed delivery status and sales trends.
 
 🔗 View Complete Project on GitHub
-
 ---
 
 ## 💼 Professional Experience
