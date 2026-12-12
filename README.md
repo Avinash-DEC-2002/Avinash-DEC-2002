@@ -1,20 +1,20 @@
 # Hi, I'm Avinash Maurya 👋
 
-### Aspiring Data Analyst | SQL | Power BI | Python | Advanced Excel
+### Data Analytics Professional | SQL | Power BI | Python | Advanced Excel
 
-I am an aspiring Data Analyst with 3 years of professional experience at Larsen & Toubro Construction and a strong interest in transforming raw data into meaningful business insights.
+I have 3 years of professional experience at Larsen & Toubro Construction, where I work with project data, Excel-based reporting, data tracking, and analysis to support project operations and decision-making. I also have hands-on experience in SQL, Power BI, Python, and data visualization, with a strong focus on transforming raw data into meaningful business insights.
 
-Currently, I am building my expertise in Data Analytics through hands-on projects involving SQL, Python, Power BI, and Excel.
-
----
+--
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on Data Analytics projects.
-- 🌱 Learning and improving my skills in Python, SQL, and Power BI.
-- 📊 Interested in Data Analysis, Data Visualization, and Business Intelligence.
-- 💼 3 years of professional experience at Larsen & Toubro Construction.
-- 🎯 Career goal: To build a career as a Data Analyst.
+- 💼 Working at Larsen & Toubro Construction with 3 years of professional experience.
+- 📊 Experienced in project data management, data tracking, reporting, and analysis.
+- 🛠️ Skilled in Advanced Excel, SQL (MySQL), Power BI, and Python.
+- 📈 Focused on Data Analysis, Data Visualization, and Business Intelligence.
+- 🔍 Interested in transforming raw data into meaningful business insights.
+- 🎯 Passionate about using data to support better business decisions.
+
 
 ---
 
@@ -56,11 +56,16 @@ An end-to-end data analytics capstone project focused on analyzing UPI transacti
 
 **Larsen & Toubro Construction Pvt. Ltd. | Mechanical Engineer | 3 Years**
 
-- Managed and maintained project-related data and records using Advanced Excel.
-- Prepared daily progress reports and operational reports.
+- Managed and analyzed project-related data using Advanced Excel.
+- Prepared daily progress reports, operational reports, and data summaries.
 - Monitored project execution activities and maintained inspection records.
-- Handled subcontractor billing and documentation.
-- Used Excel for data tracking, reporting, and analysis.
+- Handled subcontractor billing, data tracking, and documentation.
+- Used Excel for data analysis, reporting, and performance tracking.
+
+**Data Analytics Tools & Practical Experience**
+- **Excel:** Advanced data analysis, reporting, and data management.
+- **SQL (MySQL):** Data querying, filtering, joins, and analysis.
+- **Power BI:** Interactive dashboards, data visualization, and business insights.
 
 ---
 
