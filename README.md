@@ -31,7 +31,7 @@ I have 3 years of professional experience at Larsen & Toubro Construction, where
 
 📂 Featured Projects
 
-1. UPI Transaction Analysis – Data Analytics with GenAI
+**1. UPI Transaction Analysis – Data Analytics with GenAI**
 
 An end-to-end data analytics capstone project focused on analyzing UPI transactions, identifying transaction failures, and detecting fraud patterns.
 
@@ -57,7 +57,7 @@ Created executive-level business insights and recommendations.
 [UPI Transaction Analysis – Data Analytics with GenAI](https://github.com/Avinash-DEC-2002/UPI-Transaction-Analysis)
 
 
-2. E-Commerce Database Management & SQL Analysis
+**2. E-Commerce Database Management & SQL Analysis**
 
 Designed and managed a relational E-Commerce database using MySQL, including database relationships, constraints, and SQL queries.
 
@@ -90,7 +90,7 @@ Created an Entity Relationship Diagram (ERD).
  [E-Commerce Database Management & SQL Analysis](https://github.com/Avinash-DEC-2002/E-Commerce-SQL-Analysis)
 
 
-3. Amazon Sales & Delivery Performance Dashboard
+**3. Amazon Sales & Delivery Performance Dashboard**
 
 An Excel-based dashboard project focused on analyzing sales performance, product categories, regional trends, and delivery status.
 
