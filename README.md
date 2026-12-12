@@ -56,6 +56,8 @@ Created executive-level business insights and recommendations.
 
 [UPI Transaction Analysis – Data Analytics with GenAI](https://github.com/Avinash-DEC-2002/UPI-Transaction-Analysis)
 
+---
+
 
 **2. E-Commerce Database Management & SQL Analysis**
 
@@ -88,6 +90,9 @@ Performed business-oriented SQL analysis.
 Created an Entity Relationship Diagram (ERD).
 
  [E-Commerce Database Management & SQL Analysis](https://github.com/Avinash-DEC-2002/E-Commerce-SQL-Analysis)
+
+
+ ----
 
 
 **3. Amazon Sales & Delivery Performance Dashboard**
