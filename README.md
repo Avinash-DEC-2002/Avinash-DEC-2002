@@ -54,7 +54,8 @@ Developed interactive Power BI dashboards.
 
 Created executive-level business insights and recommendations.
 
-🔗 View Complete Project on GitHub
+[UPI Transaction Analysis – Data Analytics with GenAI](https://github.com/Avinash-DEC-2002/UPI-Transaction-Analysis)
+
 
 2. E-Commerce Database Management & SQL Analysis
 
@@ -86,7 +87,8 @@ Performed business-oriented SQL analysis.
 
 Created an Entity Relationship Diagram (ERD).
 
-🔗 View Complete Project on GitHub
+ [E-Commerce Database Management & SQL Analysis](https://github.com/Avinash-DEC-2002/E-Commerce-SQL-Analysis)
+
 
 3. Amazon Sales & Delivery Performance Dashboard
 
@@ -119,7 +121,9 @@ Evaluated regional and product category performance.
 
 Analyzed delivery status and sales trends.
 
-🔗 View Complete Project on GitHub
+[Amazon Sales & Delivery Performance Dashboard](https://github.com/Avinash-DEC-2002/Amazon-Sales-Excel-Dashboard)
+
+
 ---
 
 ## 💼 Professional Experience
