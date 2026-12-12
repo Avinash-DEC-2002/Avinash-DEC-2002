@@ -37,21 +37,10 @@ An end-to-end data analytics capstone project focused on analyzing UPI transacti
 
 Technologies Used:
 
-
-
-Excel
-
-
-
-MySQL
-
-
-
-Python
-
-
-
-Power BI
+- **Excel**
+- **MySQL**
+- **Python**
+- **Power BI**
 
 Key Highlights:
 
@@ -75,15 +64,15 @@ Technologies Used:
 
 
 
-MySQL
+- **MySQL**
 
 
 
-MySQL Workbench
+**MySQL Workbench**
 
 
 
-SQL
+**SQL**
 
 Key Highlights:
 
@@ -107,18 +96,18 @@ Technologies Used:
 
 
 
-Microsoft Excel
+**Microsoft Excel**
 
 
-Pivot Tables
-
-
-
-Pivot Charts
+**Pivot Tables**
 
 
 
-Excel Formulas
+**Pivot Charts**
+
+
+
+**Excel Formulas**
 
 Key Highlights:
 
