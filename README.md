@@ -1,23 +1,23 @@
 # Hi, I'm Avinash Maurya 👋
 
-### Data Analytics Professional | SQL | Power BI | Python | Advanced Excel
+### Data Analytics Professional | SQL | Power BI | Python | Advanced Excel | Tableau
 
-I have 3 years of professional experience at Larsen & Toubro Construction, where I work with project data, Excel-based reporting, data tracking, and analysis to support project operations and decision-making. I also have hands-on experience in SQL, Power BI, Python, and data visualization, with a strong focus on transforming raw data into meaningful business insights.
+I have 3 years of professional experience at Larsen & Toubro Construction, where I work with project data, Excel-based reporting, data tracking, and analysis to support project operations and decision-making.
 
---
+I also have hands-on experience in SQL, Power BI, Python, Excel, and Tableau, with a strong focus on transforming raw data into meaningful business insights.
+
+---
 
 ## 👨‍💻 About Me
 
 - 💼 Working at Larsen & Toubro Construction with 3 years of professional experience.
 - 📊 Experienced in project data management, data tracking, reporting, and analysis.
-- 🛠️ Skilled in Advanced Excel, SQL (MySQL), Power BI, and Python.
+- 🛠️ Skilled in Advanced Excel, SQL (MySQL), Power BI, Python, and Tableau.
 - 📈 Focused on Data Analysis, Data Visualization, and Business Intelligence.
 - 🔍 Interested in transforming raw data into meaningful business insights.
 - 🎯 Passionate about using data to support better business decisions.
 
-
 ---
-
 
 ## 🧰 Technologies & Tools
 
@@ -29,105 +29,106 @@ I have 3 years of professional experience at Larsen & Toubro Construction, where
 
 ---
 
-📂 Featured Projects
+## 📂 Featured Projects
 
-**1. UPI Transaction Analysis – Data Analytics with GenAI**
+### 1. UPI Transaction Analysis – Data Analytics with GenAI
 
 An end-to-end data analytics capstone project focused on analyzing UPI transactions, identifying transaction failures, and detecting fraud patterns.
 
-Technologies Used:
+**Technologies Used:**
+- Excel
+- MySQL
+- Python
+- Power BI
 
-- **Excel**
-- **MySQL**
-- **Python**
-- **Power BI**
+**Key Highlights:**
+- Analyzed 100,000 UPI transactions.
+- Identified transaction failure patterns.
+- Performed fraud analysis across devices, merchants, and regions.
+- Developed interactive Power BI dashboards.
+- Created executive-level business insights and recommendations.
 
-Key Highlights:
-
-Analyzed 100,000 UPI transactions.
-
-Identified transaction failure patterns.
-
-Performed fraud analysis across devices, merchants, and regions.
-
-Developed interactive Power BI dashboards.
-
-Created executive-level business insights and recommendations.
-
-[UPI Transaction Analysis – Data Analytics with GenAI](https://github.com/Avinash-DEC-2002/UPI-Transaction-Analysis)
+🔗 [View Project on GitHub](https://github.com/Avinash-DEC-2002/UPI-Transaction-Analysis)
 
 ---
 
-
-**2. E-Commerce Database Management & SQL Analysis**
+### 2. E-Commerce Database Management & SQL Analysis
 
 Designed and managed a relational E-Commerce database using MySQL, including database relationships, constraints, and SQL queries.
 
-Technologies Used:
+**Technologies Used:**
+- MySQL
+- MySQL Workbench
+- SQL
 
+**Key Highlights:**
+- Designed a relational database with six tables.
+- Implemented Primary Keys, Foreign Keys, UNIQUE, and CHECK constraints.
+- Practiced Joins, Aggregate Functions, and Subqueries.
+- Performed business-oriented SQL analysis.
+- Created an Entity Relationship Diagram (ERD).
 
+🔗 [View Project on GitHub](https://github.com/Avinash-DEC-2002/E-Commerce-SQL-Analysis)
 
-- **MySQL**
+---
 
-
-
-**MySQL Workbench**
-
-
-
-**SQL**
-
-Key Highlights:
-
-Designed a relational database with six tables.
-
-Implemented Primary Keys, Foreign Keys, UNIQUE, and CHECK constraints.
-
-Practiced Joins, Aggregate Functions, and Subqueries.
-
-Performed business-oriented SQL analysis.
-
-Created an Entity Relationship Diagram (ERD).
-
- [E-Commerce Database Management & SQL Analysis](https://github.com/Avinash-DEC-2002/E-Commerce-SQL-Analysis)
-
-
- ----
-
-
-**3. Amazon Sales & Delivery Performance Dashboard**
+### 3. Amazon Sales & Delivery Performance Dashboard
 
 An Excel-based dashboard project focused on analyzing sales performance, product categories, regional trends, and delivery status.
 
-Technologies Used:
+**Technologies Used:**
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- Excel Formulas
 
+**Key Highlights:**
+- Analyzed Amazon sales and delivery data.
+- Created dashboard visualizations.
+- Evaluated regional and product category performance.
+- Analyzed delivery status and sales trends.
 
+🔗 [View Project on GitHub](https://github.com/Avinash-DEC-2002/Amazon-Sales-Excel-Dashboard)
 
-**Microsoft Excel**
+---
 
+### 4. Social Media Impact on Students – Power BI Dashboard
 
-**Pivot Tables**
+An interactive Power BI dashboard analyzing the impact of social media usage on students' mental health, sleep patterns, academic performance, and relationships.
 
+**Technologies Used:**
+- Power BI
+- Data Visualization
+- Dashboard Development
 
+**Key Highlights:**
+- Analyzed social media usage patterns among students.
+- Explored mental health and lifestyle indicators.
+- Examined academic performance and sleep patterns.
+- Visualized relationships and social media-related conflicts.
+- Created interactive dashboard pages and insights.
 
-**Pivot Charts**
+🔗 [View Project on GitHub](https://github.com/Avinash-DEC-2002/Social-Media-Impact-on-Students)
 
+---
 
+### 5. Real Estate Insights Dashboard – Tableau
 
-**Excel Formulas**
+An interactive Tableau dashboard focused on analyzing real estate sales, property types, town-wise performance, and market trends.
 
-Key Highlights:
+**Technologies Used:**
+- Tableau
+- Data Visualization
+- Dashboard Development
 
-Analyzed Amazon sales and delivery data.
+**Key Highlights:**
+- Analyzed real estate sales data from 2011 to 2022.
+- Explored town-wise sales performance.
+- Analyzed property types and sales trends.
+- Created interactive visualizations and dashboards.
+- Developed a Tableau Story to present key insights.
 
-Created interactive dashboard visualizations.
-
-Evaluated regional and product category performance.
-
-Analyzed delivery status and sales trends.
-
-[Amazon Sales & Delivery Performance Dashboard](https://github.com/Avinash-DEC-2002/Amazon-Sales-Excel-Dashboard)
-
+🔗 [View Project on GitHub](https://github.com/Avinash-DEC-2002/Real-Estate-Insights-Dashboard)
 
 ---
 
@@ -141,10 +142,13 @@ Analyzed delivery status and sales trends.
 - Handled subcontractor billing, data tracking, and documentation.
 - Used Excel for data analysis, reporting, and performance tracking.
 
-**Data Analytics Tools & Practical Experience**
+### Data Analytics Tools & Practical Experience
+
 - **Excel:** Advanced data analysis, reporting, and data management.
 - **SQL (MySQL):** Data querying, filtering, joins, and analysis.
 - **Power BI:** Interactive dashboards, data visualization, and business insights.
+- **Python:** Data analysis and data manipulation.
+- **Tableau:** Interactive dashboards and data visualization.
 
 ---
 
@@ -152,7 +156,7 @@ Analyzed delivery status and sales trends.
 
 - Improving SQL query writing and data analysis.
 - Developing Python skills for data analytics.
-- Creating interactive dashboards using Power BI.
+- Creating interactive dashboards using Power BI and Tableau.
 - Building real-world data analytics projects.
 
 ---
